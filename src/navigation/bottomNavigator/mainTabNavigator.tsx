@@ -4,6 +4,7 @@ import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
 import Home from '../../screen/home/home';
 import Setting from '../../screen/setting/settings';
 import Community from '../../screen/community/community';
+import RIDCard from '../../screen/rID/rIDCard';
 import Images from '../../constants/images';
 
 const MainTabNavigator = () => {
@@ -38,7 +39,7 @@ const MainTabNavigator = () => {
             />
             <Tab.Screen
                 name="R -ID"
-                component={Setting}
+                component={RIDCard}
                 options={{
                     tabBarIcon: ({ focused }) => (
                         <Image

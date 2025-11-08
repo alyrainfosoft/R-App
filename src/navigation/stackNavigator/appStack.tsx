@@ -7,13 +7,15 @@ import ProfileScreen from '../../screen/rID';
 import PersonalDetailsScreen from '../../screen/rID/personalDetailsScreen';
 import ProfessionalDetailsScreen from '../../screen/rID/professionalDetailsScreen';
 import PropertyDetailsScreen from '../../screen/rID/propertyDetailsScreen';
-import Pluses from '../../screen/pluses';
 import ProjectDetails from '../../screen/pluses/projectDetails';
 import Project from '../../screen/project';
 import Feedback from '../../screen/feedback';
-import Desk from '../../screen/desk';
 import MainTabNavigator from '../bottomNavigator/mainTabNavigator';
 import ProfileSetting from '../../screen/setting/profileSetting';
+import Plots from '../../screen/plots';
+import Commission from '../../screen/commission';
+import Leads from '../../screen/leads';
+import Collateral from '../../screen/collateral';
 
 const Stack = createStackNavigator();
 
@@ -28,12 +30,14 @@ const AppStack = () => {
       <Stack.Screen name="PersonalDetails" component={PersonalDetailsScreen} />
       <Stack.Screen name="ProfessionalDetails" component={ProfessionalDetailsScreen} />
       <Stack.Screen name="PropertyDetails" component={PropertyDetailsScreen} />
-      <Stack.Screen name="Pluses" component={Pluses} />
       <Stack.Screen name="ProjectDetails" component={ProjectDetails} />
       <Stack.Screen name="Project" component={Project} />
       <Stack.Screen name="Feedback" component={Feedback} />
-      <Stack.Screen name="Desk" component={Desk} />
       <Stack.Screen name="ProfileSetting" component={ProfileSetting} />
+      <Stack.Screen name="Plots" component={Plots} />
+      <Stack.Screen name="Commission" component={Commission} />
+      <Stack.Screen name="Leads" component={Leads} />
+      <Stack.Screen name="Collateral" component={Collateral} />
     </Stack.Navigator>
   );
 }

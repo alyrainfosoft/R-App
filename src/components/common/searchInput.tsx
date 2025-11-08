@@ -2,6 +2,7 @@ import React from 'react';
 import { View, Text, StyleSheet, Image, TextInput } from 'react-native';
 import { SearchInputStyles } from './styles';
 import { COLORS, IMAGES } from '../../constants';
+import { THEME } from '../../constants/theme';
 
 const SearchInput = ({
   value,
@@ -17,12 +18,15 @@ const SearchInput = ({
       <TextInput
         value={value}
         onChangeText={onChangeText}
-        placeholder={placeholder}
+        placeholder={placeholder || 'Search Name, number'}
         style={SearchInputStyles.searchInput}
-        placeholderTextColor={COLORS.GREY_TEXT}
+        placeholderTextColor={THEME.SECONDARY_FONT}
       />
-      <Image source={IMAGES.SEARCH} style={SearchInputStyles.searchIcon} />
-      {/* <Text>SearchInput</Text> */}
+      <Image 
+        source={IMAGES.SEARCH} 
+        style={SearchInputStyles.searchIcon}
+        resizeMode="contain"
+      />
     </View>
   );
 };

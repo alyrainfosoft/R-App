@@ -1,34 +1,29 @@
 import { StyleSheet } from 'react-native';
 import { COLORS, FF, LH } from '../../../constants';
+import { THEME } from '../../../constants/theme';
 
 const SearchInputStyles = StyleSheet.create({
   container: {
-    // borderWidth: 1,
     flexDirection: 'row',
     alignItems: 'center',
-    // flex: 1,
-    // borderWidth: 1,
-    // borderColor: ,
-    backgroundColor: '#7575751A',
+    backgroundColor: THEME.BACKGROUND_COLOR,
     borderRadius: 8,
-    paddingHorizontal:10
+    paddingHorizontal: 12,
+    paddingVertical: 8,
   },
   searchIcon: {
     width: 20,
     height: 20,
-    // marginLeft: 10,
+    marginRight: 4,
   },
   searchInput: {
-    // paddingHorizontal: 10,
-    fontSize: 16,
+    fontSize: THEME.TYPOGRAPHY.H3.fontSize,
+    lineHeight: THEME.TYPOGRAPHY.H3.lineHeight,
     fontFamily: FF[500],
-    color: COLORS.BLACK_TEXT,
+    color: THEME.PRIMARY_FONT,
     paddingHorizontal: 10,
-    paddingVertical: 10,
-    // borderWidth:1,
-    flex:1
-    // lineHeight:LH.LH24,
-    // borderWidth:1
+    paddingVertical: 8,
+    flex: 1,
   },
 });
 

@@ -36,6 +36,7 @@ import { getProfessionalListReducer } from "./profile/getProfessionalListReducer
 import { createProfessionalReducer } from "./profile/createProfessionalReducer";
 import feedbackReducer from "./feedback/feedbackReducer";
 import getFeedbackModuleListReducer from "./feedback/getFeedbackModuleReducer";
+import employeeDetailsReducer from "./employee/employeeDetailsReducer";
 import { RESET_STORE } from "../actionType";
 
 
@@ -75,6 +76,7 @@ const appReducer = combineReducers({
   getFeedbackModuleList: getFeedbackModuleListReducer,
   getProfessionalList: getProfessionalListReducer,
   createProfessional: createProfessionalReducer,
+  employeeDetails: employeeDetailsReducer,
 });
 
 export type RootState = ReturnType<typeof appReducer>;
